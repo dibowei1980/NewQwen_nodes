@@ -1,0 +1,2 @@
+# NewQwen_nodes
+改进TextEncodeQwenImageEditPlus节点
